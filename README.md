@@ -1,16 +1,54 @@
-# React + Vite
+🧠 DeadlineGuard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DeadlineGuard is a React-based task management dashboard designed to help users organize work, track deadlines, and improve productivity through real-time filtering, prioritization, and workload insights.
 
-Currently, two official plugins are available:
+It uses a modular component structure and custom hooks for clean state management and scalability.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---  
+link : https://deadlineguard-89lh.vercel.app/ 
 
-## React Compiler
+## 🚀ABOUT PROJECT
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create and manage tasks with title, due date, and priority
+- Deadline tracking with overdue, today, and upcoming categorization
+- Real-time search functionality
+- Priority-based filtering (High / Medium / Low)
+- Task sorting (Newest, Oldest, Due Date, Priority)
+- Dashboard overview (Total, Completed, Overdue, High Priority)
+- Workload health indicator for productivity insights
+- Responsive and clean UI using Tailwind CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧩 Tech Stack
+
+- React (Functional Components + Hooks)
+- JavaScript (ES6+)
+- Tailwind CSS
+- Custom Hooks (useTasks)
+
+---
+
+## 🏗️ Architecture
+
+The project follows a modular frontend architecture:
+
+- Pages handle layout and orchestration (Dashboard)
+- Components are reusable UI building blocks
+- Custom hooks manage centralized task state
+- Filtering, sorting, and search logic are separated for clarity
+
+This structure ensures scalability and maintainability.
+
+---
+
+## 📂 Project Structure
+
+src/
+├── components/
+├── hooks/
+├── pages/
+├── App.jsx
+└── main.jsx
+
+
